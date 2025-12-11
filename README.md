@@ -1,24 +1,26 @@
-# react-native-google-credentials-manager
+# [WIP] react-native-google-credentials-manager
 
-API to communicate with Google credentials manager
+Work in Progress module for React Native to communicate with Google credentials manager
 
-## Installation
+## Screenshots
+
+![alt text](credman-bottomsheet-animated.gif)
+
+<!-- ## Installation
 
 ```sh
 npm install react-native-google-credentials-manager
-```
+``` -->
 
 ## Usage
 
-
 ```js
-import { multiply } from 'react-native-google-credentials-manager';
+import { signIn } from 'react-native-google-credentials-manager';
 
 // ...
 
-const result = multiply(3, 7);
+const id = signIn(<server-client-id>);
 ```
-
 
 ## Contributing
 
